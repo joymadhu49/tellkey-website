@@ -1,6 +1,6 @@
-# Sayboard website
+# Tellkey website
 
-Public legal and support pages for **Sayboard**, the iPhone keyboard that types
+Public legal and support pages for **Tellkey**, the iPhone keyboard that types
 what you say. Served by GitHub Pages so the App Store URLs stay live
 independently of the app's backend.
 
