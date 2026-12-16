@@ -26,7 +26,7 @@
     <ul>
       <li>We never log, store, or transmit your keystrokes.</li>
       <li>Audio is sent only while you are recording, and is discarded immediately after it is
-      turned into text. It is never stored and never used to train AI models.</li>
+      turned into text. We do not store it or use it to train AI models.</li>
       <li>Your clipboard history and snippets stay on your device.</li>
       <li>We do not sell your data, and we do not use third-party analytics or advertising.</li>
     </ul>
@@ -41,15 +41,18 @@
     selected text is sent for processing and returned. It is not stored on our servers.</li>
     <li><strong>Clipboard history and snippets.</strong> Saved only in Tellkey's private storage on
     your device. They are never uploaded to us.</li>
-    <li><strong>Account information.</strong> If you choose Sign in with Apple, we store the
-    identifier Apple provides and the name you share, on your device. Signing in is optional.</li>
+    <li><strong>Account information.</strong> Signing in is optional. If you choose Sign in with
+    Apple, the name you share stays on your device. Our service stores the identifier Apple provides,
+    your email address (or the private relay address Apple creates for you), and which devices and
+    subscription belong to your account. We use this to restore your subscription and to help you when
+    you contact support, and for nothing else.</li>
     <li><strong>Subscription status.</strong> When you subscribe, your iPhone sends the receipt that
     Apple signed to our service so it can confirm the subscription is active. It contains the
     product you bought and its expiry date. It does not contain your name, your email, or your
     payment details, and we never see your card.</li>
-    <li><strong>Anonymous usage counters.</strong> Our service keeps a temporary, anonymous counter
-    tied to a random device identifier so we can apply fair-use limits. It expires automatically and
-    is not linked to your identity.</li>
+    <li><strong>Usage counters.</strong> Our service keeps a temporary record of when requests were
+    made, tied to a random device identifier or to your subscription, so we can apply fair-use limits.
+    It contains no audio or text, and it expires about a day after your last request.</li>
   </ul>
 
   <h2>What we never do</h2>
@@ -89,9 +92,11 @@
     <li>Clear your clipboard history at any time from the keyboard or the app, or set it to
     auto-delete after an hour, a day, a week, or 30 days.</li>
     <li>Delete your account and all associated data from the app: Settings, then Delete Account.
-    This removes your local data and asks our service to erase the anonymous counter and the
-    subscription record tied to your device.</li>
-    <li>Deleting the app removes all data stored on your device.</li>
+    This removes your local data and asks our service to erase your account record, including your
+    email address. To prevent misuse, we keep a marker for up to 60 days that holds only Apple's
+    number for the subscription and the time of deletion.</li>
+    <li>Deleting the app removes its data from your device, except your sign-in details, which iOS
+    keeps in the Keychain. Use Delete Account first to remove those and your server record.</li>
     <li>You may email us to ask what data relates to you, or to request deletion.</li>
   </ul>
 
